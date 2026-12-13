@@ -1,0 +1,13 @@
+name: Rimsha Mudassir
+
+on:
+ push:
+   branches: [ main ]
+
+jobs:
+  demo:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: Greetings
+       run: echo "Hrllo From Pakistan"
